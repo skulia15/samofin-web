@@ -36,6 +36,8 @@
 </style>
 </head>
 <body>
+<div class="desk">
+<div class="sheet">
 <div class="wrap">
   <header class="site-header">
     <a href="__LINK:home__" class="brand" aria-label="Samofin Tækni">
@@ -51,6 +53,18 @@
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
     </nav>
     <div class="header-end">
+      <details class="menu">
+        <summary data-i18n="menu.label">Menu</summary>
+        <div class="menu-panel">
+          <a href="#problem" data-i18n="nav.problem">Problem</a>
+          <a href="#how" data-i18n="nav.how">How it works</a>
+          <a href="#files" data-i18n="nav.files">Files</a>
+          <a href="#principles" data-i18n="nav.principles">Data handling</a>
+          <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+          <a href="mailto:hello@samofin.com">hello@samofin.com</a>
+        </div>
+      </details>
       <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
         <a href="__PATH_EN__" hreflang="en" lang="en" title="English" aria-current="page" data-i18n-aria-current="lang.current.en">EN</a>
         <a href="__PATH_IS__" hreflang="is" lang="is" title="Íslenska" aria-current="false" data-i18n-aria-current="lang.current.is">IS</a>
@@ -63,18 +77,22 @@
 <main>
   <section id="top" class="hero">
     <div class="wrap">
+      <div class="hero-stack">
       <h1 data-i18n="hero.title">Keep Procore, AjourBox and SharePoint up to date with Autodesk Forma</h1>
+      <div>
       <p class="lede" data-i18n="hero.lede">Samofin Connector copies new drawings, models and documents from Forma Data Management (formerly Autodesk Docs) to the system your site team uses. Designers keep working in Forma as they do today, and the site team sees each new revision in its own system without anyone downloading and uploading files.</p>
       <div class="actions">
         <!--email_off--><a class="btn" href="mailto:hello@samofin.com?subject=Samofin%20Connector%20pilot&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20to%20join%20the%20Samofin%20Connector%20pilot.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0AProject%20we%27d%20start%20with%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="hero.cta" data-i18n-href="hero.cta.href">Join the pilot</a><!--/email_off-->
         <span class="status" data-i18n="hero.status">Pilot places open now · general launch 2027</span>
+      </div>
+      </div>
       </div>
 
       <figure class="stage" style="margin-left:0;margin-right:0;margin-bottom:0;">
         <div class="window" role="group" aria-label="Example of the connector log" data-i18n-aria-label="hero.log.label">
           <div class="window-bar">
             <span class="who"><img src="/samofin-mark.svg" alt="">Samofin Connector</span>
-            <span class="live" data-i18n="hero.log.status">Checking linked folders every 15 minutes</span>
+            <span class="bar-end"><span class="tag" data-i18n="ex.tag">Example</span><span class="live" data-i18n="hero.log.status">Checking linked folders every 15 minutes</span></span>
           </div>
           <div class="scroll-x">
             <table class="data">
@@ -89,30 +107,16 @@
             </table>
           </div>
         </div>
-        <figcaption class="caption" data-i18n="hero.log.caption">Example. File names and times are illustrative.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section id="problem" class="sec night">
-    <div class="wrap two">
-      <div>
+  <section id="problem" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
         <h2 data-i18n="problem.title">When files are copied by hand, the site falls behind</h2>
-        <p class="lede" style="margin-top:24px;" data-i18n="problem.body">Architects and engineers publish their drawings in Forma Data Management. Contractors, however, run site work and quality control in Procore, AjourBox or SharePoint. Someone has to copy each revision from one system to the other. It is repetitive work, and a single missed revision can mean building from an outdated drawing.</p>
+        <p class="lede" data-i18n="problem.body">Architects and engineers publish their drawings in Forma Data Management. Contractors, however, run site work and quality control in Procore, AjourBox or SharePoint. Someone has to copy each revision from one system to the other. It is repetitive work, and a single missed revision can mean building from an outdated drawing.</p>
       </div>
-      <figure style="margin:0;">
-        <div class="drift-box scroll-x">
-          <table class="data" aria-label="Drawing versions in Forma and on site" data-i18n-aria-label="drift.table.label">
-            <thead><tr><th data-i18n="drift.drawing">Drawing</th><th>Forma</th><th data-i18n="drift.site">Site</th><th data-i18n="drift.status">Status</th></tr></thead>
-            <tbody>
-              <tr><td><span class="mono">S-101</span><span class="desc" data-i18n="file.s101">Foundation plan</span></td><td><span class="ver">V4</span></td><td><span class="ver old">V2</span></td><td class="behind" data-i18n="drift.behind2">2 behind</td></tr>
-              <tr><td><span class="mono">S-201</span><span class="desc" data-i18n="file.s201">Sections</span></td><td><span class="ver">V3</span></td><td><span class="ver">V3</span></td><td class="ok" data-i18n="drift.current">current</td></tr>
-              <tr><td><span class="mono">A-110</span><span class="desc" data-i18n="file.a110">Floor plan, level 1</span></td><td><span class="ver">V6</span></td><td><span class="ver old">V5</span></td><td class="behind" data-i18n="drift.behind1">1 behind</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <figcaption class="caption" data-i18n="drift.caption">Example. Forma holds the latest revision. The site system holds the last one someone copied.</figcaption>
-      </figure>
     </div>
   </section>
 
@@ -121,10 +125,13 @@
       <div class="sec-head">
         <h2 data-i18n="how.title">After setup, new revisions are copied automatically</h2>
       </div>
+      <div class="video">
       <video class="explainer" controls muted loop playsinline preload="none" width="1280" height="720" poster="/samofin-construction-sync-poster.jpg" aria-label="Explainer video: how Samofin Connector works (30 seconds)" data-i18n-aria-label="hero.video.label">
         <source src="/samofin-construction-sync.mp4" type="video/mp4">
       </video>
-      <ol class="steps" style="margin-top:64px;">
+      <button class="play" type="button" hidden aria-label="Play video" data-i18n-aria-label="video.play"><span></span></button>
+      </div>
+      <ol class="steps">
         <li><div><h3 data-i18n="step.connect.t">Connect</h3><p data-i18n="step.connect.d">Your Autodesk administrator gives Samofin Connector read-only access as a custom integration.</p></div></li>
         <li><div><h3 data-i18n="step.map.t">Link folders</h3><p data-i18n="step.map.d">We work with you to decide which Autodesk folders go to which folders in your site system.</p></div></li>
         <li><div><h3 data-i18n="step.review.t">Review</h3><p data-i18n="step.review.d">Before anything is copied, you see a test run that lists every file the connector will create.</p></div></li>
@@ -167,10 +174,10 @@
           </div>
           <div class="notes">
             <div class="legend">
+              <span class="tag" data-i18n="ex.tag">Example</span>
               <span><span class="sw-linked"></span><span data-i18n="files.legend.mapped">linked folder</span></span>
               <span data-i18n="files.legend.flagged">flagged: deleted in Forma, kept in the site system</span>
             </div>
-            <p class="caption" data-i18n="files.caption">Example. Folder names, files and dates are illustrative.</p>
           </div>
           <div class="window">
             <div class="tree-head"><span data-i18n="files.history">Version history</span><span class="mode" data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></div>
@@ -189,7 +196,7 @@
     </div>
   </section>
 
-  <section id="principles" class="sec night">
+  <section id="principles" class="sec">
     <div class="wrap">
       <div class="sec-head">
         <h2 data-i18n="principles.title">How your data is handled</h2>
@@ -206,21 +213,31 @@
     </div>
   </section>
 
-  <section id="pricing" class="sec signal">
-    <div class="wrap band-grid">
+  <section id="pricing" class="sec">
+    <div class="wrap two">
       <div>
         <h2 data-i18n="pricing.title">A fixed monthly price for each project</h2>
         <p class="lede" style="margin-top:20px;" data-i18n="pricing.body">There is a one-time setup fee, then a fixed monthly fee for each active project. Everyone on your team can use it, with no per-user charges. When a project ends, syncing stops and we archive it free of charge. Files already copied stay in your site system. Tell us about your projects and we will send you a quote.</p>
       </div>
-      <div class="actions">
-        <!--email_off--><a class="btn ink" href="mailto:hello@samofin.com?subject=Quote%20for%20Samofin%20Connector&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20a%20quote%20for%20Samofin%20Connector.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0ANumber%20of%20active%20projects%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="pricing.cta" data-i18n-href="pricing.href">Request a quote</a><!--/email_off-->
+      <div>
+        <dl class="rows price">
+          <div><dt data-i18n="price.setup.t">Setup</dt><dd data-i18n="price.setup.d">One-time fee</dd></div>
+          <div><dt data-i18n="price.project.t">Each active project</dt><dd data-i18n="price.project.d">Fixed monthly fee</dd></div>
+          <div><dt data-i18n="price.users.t">Users</dt><dd data-i18n="price.users.d">Your whole team, with no per-user charges</dd></div>
+          <div><dt data-i18n="price.end.t">When a project ends</dt><dd data-i18n="price.end.d">Syncing stops and we archive it free of charge</dd></div>
+        </dl>
+        <div class="actions">
+          <!--email_off--><a class="btn" href="mailto:hello@samofin.com?subject=Quote%20for%20Samofin%20Connector&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20a%20quote%20for%20Samofin%20Connector.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0ANumber%20of%20active%20projects%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="pricing.cta" data-i18n-href="pricing.href">Request a quote</a><!--/email_off-->
+        </div>
       </div>
     </div>
   </section>
 
   <section id="faq" class="sec">
-    <div class="wrap two">
-      <h2 data-i18n="faq.title">Questions and answers</h2>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="faq.title">Questions and answers</h2>
+      </div>
       <dl class="qa">
         <div><dt data-i18n="faq.types.q">Which file types can it copy?</dt><dd data-i18n="faq.types.a">The connector copies every file in a linked folder unchanged, whatever its type, including PDF, DWG, IFC, RVT and Office files.</dd></div>
         <div><dt data-i18n="faq.speed.q">How quickly do new revisions appear?</dt><dd data-i18n="faq.speed.a">New revisions appear within an hour. By default, the connector checks linked folders for changes every 15 minutes.</dd></div>
@@ -235,8 +252,19 @@
 </main>
 
 <!--include:footer.html-->
+</div>
+</div>
 
 <script>
+// Play button over the poster; native controls appear once the video plays.
+(() => {
+  const video = document.querySelector('.explainer'), btn = document.querySelector('.play');
+  if (!video || !btn) return;
+  video.controls = false; btn.hidden = false;
+  btn.addEventListener('click', () => { video.muted = false; video.play().catch(() => {}); });
+  video.addEventListener('play', () => { btn.hidden = true; video.controls = true; });
+})();
+
 // Explainer video: plays muted on loop while on screen, unless reduced motion or reduced data is
 // preferred, the viewport is phone-sized (the file is large), or the visitor paused it themselves.
 (() => {

@@ -35,6 +35,8 @@
 </style>
 </head>
 <body>
+<div class="desk">
+<div class="sheet">
 <div class="wrap">
   <header class="site-header">
     <a href="__LINK:home__" class="brand" aria-label="Samofin Tækni">
@@ -48,6 +50,16 @@
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
     </nav>
     <div class="header-end">
+      <details class="menu">
+        <summary data-i18n="menu.label">Menu</summary>
+        <div class="menu-panel">
+          <a href="#access" data-i18n="sp.nav.access">Access</a>
+          <a href="#setup" data-i18n="sp.nav.setup">Setup</a>
+          <a href="#library" data-i18n="sp.nav.library">Library settings</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+          <a href="mailto:hello@samofin.com">hello@samofin.com</a>
+        </div>
+      </details>
       <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
         <a href="__PATH_EN__" hreflang="en" lang="en" title="English" aria-current="page" data-i18n-aria-current="lang.current.en">EN</a>
         <a href="__PATH_IS__" hreflang="is" lang="is" title="Íslenska" aria-current="false" data-i18n-aria-current="lang.current.is">IS</a>
@@ -71,7 +83,7 @@
         <div class="window" role="group" aria-label="Example of the connector’s SharePoint permission" data-i18n-aria-label="sp.perm.label">
           <div class="window-bar">
             <span class="who"><img src="/icons/sharepoint.svg" alt=""><span data-i18n="sp.perm.title">Site permission</span></span>
-            <span class="live" data-i18n="sp.perm.status">Connected</span>
+            <span class="bar-end"><span class="tag" data-i18n="ex.tag">Example</span><span class="live" data-i18n="sp.perm.status">Connected</span></span>
           </div>
           <table class="data">
             <tbody>
@@ -82,12 +94,11 @@
             </tbody>
           </table>
         </div>
-        <figcaption class="caption" data-i18n="sp.perm.caption">Example. The site address is illustrative.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section id="access" class="sec night">
+  <section id="access" class="sec">
     <div class="wrap">
       <div class="sec-head">
         <h2 data-i18n="sp.access.title">What the connector can access in Microsoft 365</h2>
@@ -161,5 +172,7 @@
 </main>
 
 <!--include:footer.html-->
+</div>
+</div>
 </body>
 </html>
