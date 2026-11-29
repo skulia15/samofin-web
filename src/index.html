@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="meta.title">Autodesk Forma (ACC) to Procore, AjourBox &amp; SharePoint – Samofin</title>
 <meta name="description" data-i18n-content="meta.description" content="Samofin Connector copies new drawings, models and documents from Autodesk Forma to Procore, AjourBox and SharePoint, so the site works from the current revision.">
-<meta name="theme-color" content="#F6F5F1">
+<meta name="theme-color" content="#FAFAF8">
 <link rel="canonical" href="https://samofin.com__PATH__">
 <link rel="alternate" hreflang="en" href="https://samofin.com__PATH_EN__">
 <link rel="alternate" hreflang="is" href="https://samofin.com__PATH_IS__">
@@ -27,7 +27,7 @@
 <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/host-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <!--site-jsonld-->
 <!--video-jsonld-->
 <!--faq-jsonld-->
@@ -36,255 +36,207 @@
 </style>
 </head>
 <body>
-<div class="outer">
-  <div class="sheet">
-    <div class="inner">
-
-      <header class="site-header">
-        <a href="__LINK:home__" class="brand" aria-label="Samofin Tækni">
-          <img src="/samofin-mark.svg" alt="">
-          <span class="brand-name">Samofin <span>Tækni</span></span>
-        </a>
-        <nav class="site-nav" aria-label="Sections" data-i18n-aria-label="nav.label">
-          <a href="#problem" data-i18n="nav.problem">Problem</a>
-          <a href="#how" data-i18n="nav.how">How it works</a>
-          <a href="#files" data-i18n="nav.files">Files</a>
-          <a href="#principles" data-i18n="nav.principles">Data handling</a>
-          <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
-          <a href="#faq" data-i18n="nav.faq">FAQ</a>
-        </nav>
-        <div class="header-end">
-          <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
-            <a href="__PATH_EN__" hreflang="en" lang="en" title="English" aria-current="page" data-i18n-aria-current="lang.current.en">EN</a>
-            <a href="__PATH_IS__" hreflang="is" lang="is" title="Íslenska" aria-current="false" data-i18n-aria-current="lang.current.is">IS</a>
-          </div>
-          <a class="header-mail" href="mailto:hello@samofin.com">hello@samofin.com</a>
-        </div>
-      </header>
-
-      <main>
-        <section id="top" class="hero">
-          <h1 data-i18n="hero.title">Keep Procore, AjourBox and SharePoint up to date with Autodesk Forma</h1>
-          <p data-i18n="hero.lede">Samofin Connector copies new drawings, models and documents from Forma Data Management (formerly Autodesk Docs) to the system your site team uses. Designers keep working in Forma as they do today, and the site team sees each new revision in its own system without anyone downloading and uploading files.</p>
-          <div class="launch">
-            <!--email_off--><a class="cta" href="mailto:hello@samofin.com?subject=Samofin%20Connector%20pilot&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20to%20join%20the%20Samofin%20Connector%20pilot.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0AProject%20we%27d%20start%20with%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="hero.cta" data-i18n-href="hero.cta.href">Join the pilot</a><!--/email_off-->
-            <span class="label" data-i18n="hero.status">Pilot places open now · general launch 2027</span>
-          </div>
-          <video class="explainer" controls muted loop playsinline preload="none" width="1280" height="720" poster="/samofin-construction-sync-poster.jpg" aria-label="Explainer video: how Samofin Connector works (30 seconds)" data-i18n-aria-label="hero.video.label">
-            <source src="/samofin-construction-sync.mp4" type="video/mp4">
-          </video>
-        </section>
-
-        <section id="problem" class="split">
-          <h2 data-i18n="problem.title">When files are copied by hand, the site falls behind</h2>
-          <div>
-            <p data-i18n="problem.body">Architects and engineers publish their drawings in Forma Data Management. Contractors, however, run site work and quality control in Procore, AjourBox or SharePoint. Someone has to copy each revision from one system to the other. It is repetitive work, and a single missed revision can mean building from an outdated drawing.</p>
-            <figure class="fig-block">
-              <div class="drift" role="table" aria-label="Drawing versions in Forma and on site" data-i18n-aria-label="drift.table.label">
-                <div class="drift-row drift-head" role="row"><span role="columnheader" data-i18n="drift.drawing">DRAWING</span><span role="columnheader">FORMA</span><span role="presentation"></span><span role="columnheader" data-i18n="drift.site">SITE</span><span role="columnheader" data-i18n="drift.status">STATUS</span></div>
-                <div class="drift-row" role="row"><div role="cell"><div>S-101</div><div class="desc" data-i18n="file.s101">Foundation plan</div></div><span role="cell">V4</span><span role="presentation"></span><span role="cell" class="stale">V2</span><span role="cell" data-i18n="drift.behind2">2 behind</span></div>
-                <div class="drift-row" role="row"><div role="cell"><div>S-201</div><div class="desc" data-i18n="file.s201">Sections</div></div><span role="cell">V3</span><span role="presentation"></span><span role="cell">V3</span><span role="cell" class="ok" data-i18n="drift.current">current</span></div>
-                <div class="drift-row" role="row"><div role="cell"><div>A-110</div><div class="desc" data-i18n="file.a110">Floor plan, level 1</div></div><span role="cell">V6</span><span role="presentation"></span><span role="cell" class="stale">V5</span><span role="cell" data-i18n="drift.behind1">1 behind</span></div>
-              </div>
-              <div class="legend">
-                <span><span class="sw-hand"></span><span data-i18n="drift.legend.hand">copied by hand</span></span>
-                <span><span class="sw-stale stale"></span><span data-i18n="drift.legend.stale">outdated on site</span></span>
-              </div>
-              <figcaption data-i18n="drift.caption">Fig. 1 · Example. Forma holds the latest revision. The site system holds the last one someone copied.</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section id="how" class="split">
-          <h2 data-i18n="how.title">After setup, new revisions are copied automatically</h2>
-          <div>
-            <figure>
-              <div class="dia-wide" aria-hidden="true">
-                <div class="card">
-                  <div class="card-head"><span data-i18n="fig.source">SOURCE</span><span data-i18n="fig.read">READ</span></div>
-                  <div class="card-name"><img class="ic" src="/icons/autodesk-forma.svg" alt="" width="24" height="24">Forma Data Management</div>
-                  <div class="card-sub">S-101 <span data-v="src">V4</span><span class="dot" data-dot="src"></span></div>
-                </div>
-                <div class="edge arrow-r"><span class="mono" data-i18n="fig.readonly">read-only</span><span class="tok" data-tok="1" data-v="src">V4</span></div>
-                <div class="card hub">
-                  <div class="card-head"><span>SAMOFIN TÆKNI</span></div>
-                  <div class="card-name"><img class="ic" src="/icons/samofin-mark-light.svg" alt="" width="24" height="24"><span data-i18n="fig.hub">Connector</span></div>
-                  <div class="card-sub"><span data-i18n="fig.copylog">copy · log</span> · <span data-v="log">V4</span></div>
-                </div>
-                <div class="fan">
-                  <span class="line" style="left:0;width:45%;top:90px;height:1px;"></span>
-                  <span class="line" style="left:45%;top:26px;width:1px;height:129px;"></span>
-                  <span class="line arrow-r" style="left:45%;right:0;top:26px;height:1px;"><span class="tok" data-tok="2" data-v="src">V4</span></span>
-                  <span class="line arrow-r" style="left:45%;right:0;top:90px;height:1px;"><span class="tok" data-tok="2" data-v="src">V4</span></span>
-                  <span class="line arrow-r" style="left:45%;right:0;top:154px;height:1px;"><span class="tok" data-tok="2" data-v="src">V4</span></span>
-                </div>
-                <div class="targets">
-                  <div class="card tgt"><img class="ic" src="/icons/procore.png" alt="" width="22" height="22"><span class="name">Procore</span><span class="card-sub"><span class="dot" data-dot="tgt"></span><span data-v="tgt">V4</span></span></div>
-                  <div class="card tgt"><img class="ic" src="/icons/eg-ajour.svg" alt="" width="22" height="22"><span class="name">AjourBox</span><span class="card-sub"><span class="dot" data-dot="tgt"></span><span data-v="tgt">V4</span></span></div>
-                  <div class="card tgt"><img class="ic" src="/icons/sharepoint.svg" alt="" width="22" height="22"><span class="name">SharePoint</span><span class="card-sub"><span class="dot" data-dot="tgt"></span><span data-v="tgt">V4</span></span></div>
-                </div>
-              </div>
-
-              <div class="dia-narrow" aria-hidden="true">
-                <div class="card">
-                  <div class="card-head"><span data-i18n="fig.source">SOURCE</span><span data-i18n="fig.read">READ</span></div>
-                  <div class="card-name"><img class="ic" src="/icons/autodesk-forma.svg" alt="" width="24" height="24">Forma Data Management</div>
-                  <div class="card-sub">S-101 <span data-v="src">V4</span><span class="dot" data-dot="src"></span></div>
-                </div>
-                <div class="vline arrow-d" style="height:48px;"><span class="mono" data-i18n="fig.readonly">read-only</span><span class="tok" data-tok="1" data-v="src">V4</span></div>
-                <div class="card hub">
-                  <div class="card-head"><span>SAMOFIN TÆKNI</span></div>
-                  <div class="card-name"><img class="ic" src="/icons/samofin-mark-light.svg" alt="" width="24" height="24"><span data-i18n="fig.hub">Connector</span></div>
-                  <div class="card-sub"><span data-i18n="fig.copylog">copy · log</span> · <span data-v="log">V4</span></div>
-                </div>
-                <div class="vline" style="height:20px;"></div>
-                <div class="bus"></div>
-                <div class="targets">
-                  <div><div class="vline arrow-d" style="height:40px;"><span class="tok" data-tok="2" data-v="src">V4</span></div><div class="card tgt"><img class="ic" src="/icons/procore.png" alt="" width="22" height="22"><span class="name">Procore</span><span class="card-sub"><span class="dot" data-dot="tgt"></span><span data-v="tgt">V4</span></span></div></div>
-                  <div><div class="vline arrow-d" style="height:40px;"><span class="tok" data-tok="2" data-v="src">V4</span></div><div class="card tgt"><img class="ic" src="/icons/eg-ajour.svg" alt="" width="22" height="22"><span class="name">AjourBox</span><span class="card-sub"><span class="dot" data-dot="tgt"></span><span data-v="tgt">V4</span></span></div></div>
-                  <div><div class="vline arrow-d" style="height:40px;"><span class="tok" data-tok="2" data-v="src">V4</span></div><div class="card tgt"><img class="ic" src="/icons/sharepoint.svg" alt="" width="22" height="22"><span class="name">SharePoint</span><span class="card-sub"><span class="dot" data-dot="tgt"></span><span data-v="tgt">V4</span></span></div></div>
-                </div>
-              </div>
-
-              <figcaption data-i18n="fig.caption">Fig. 2 · When S-101 moves to V4 in Forma Data Management, the connector copies it to each site system and logs the copy.</figcaption>
-            </figure>
-
-            <ol class="rows steps">
-              <li><span class="n">1</span><span class="t" data-i18n="step.connect.t">Connect</span><span class="d" data-i18n="step.connect.d">Your Autodesk administrator gives Samofin Connector read-only access as a custom integration.</span></li>
-              <li><span class="n">2</span><span class="t" data-i18n="step.map.t">Link folders</span><span class="d" data-i18n="step.map.d">We work with you to decide which Autodesk folders go to which folders in your site system.</span></li>
-              <li><span class="n">3</span><span class="t" data-i18n="step.review.t">Review</span><span class="d" data-i18n="step.review.d">Before anything is copied, you see a test run that lists every file the connector will create.</span></li>
-              <li><span class="n">4</span><span class="t" data-i18n="step.sync.t">Sync</span><span class="d" data-i18n="step.sync.d">From then on, the connector copies each new revision automatically and records it in the log.</span></li>
-            </ol>
-          </div>
-        </section>
-
-        <section id="files" class="split">
-          <h2 data-i18n="files.title">Every revision goes to the matching folder</h2>
-          <div>
-            <p data-i18n="files.body">Each folder in Forma Data Management is linked to a folder in your site system. When a file changes, the connector copies the new version to the linked folder, and the log records which version went where and when.</p>
-
-            <figure class="fig-block">
-              <div class="trees">
-                <div class="tree">
-                  <div class="tree-head"><span class="label" data-i18n="files.src">SOURCE · FORMA DATA MANAGEMENT</span><span class="mode" data-i18n="files.read">read</span></div>
-                  <div class="tree-body">
-                    <div><span class="p" data-i18n="files.root.src">Project Files</span></div>
-                    <div class="muted"><span class="p">├─ 01_Arch</span></div>
-                    <div><span class="p">├─ 02_Struct</span><span class="dot"></span></div>
-                    <div><span class="p">│  ├─ <span data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></span><span class="ver">V4</span></div>
-                    <div><span class="p">│  └─ <span data-i18n="file.s201.pdf">S-201 Sections.pdf</span></span><span class="ver">V2</span></div>
-                    <div class="muted"><span class="p">└─ 03_Mech</span></div>
-                  </div>
-                </div>
-                <div class="tree">
-                  <div class="tree-head"><span class="label" data-i18n="files.tgt">SITE SYSTEM</span><span class="mode" data-i18n="files.write">write</span></div>
-                  <div class="tree-body">
-                    <div><span class="p" data-i18n="files.root.tgt">Documents</span></div>
-                    <div><span class="p">└─ <span data-i18n="files.dir.drawings">Drawings</span></span></div>
-                    <div><span class="p">   └─ <span data-i18n="files.dir.structural">Structural</span></span><span class="dot"></span></div>
-                    <div><span class="p">      ├─ <span data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></span><span class="ver">V4</span></div>
-                    <div><span class="p">      ├─ <span data-i18n="file.s201.pdf">S-201 Sections.pdf</span></span><span class="ver">V2</span></div>
-                    <div class="muted"><span class="p">      └─ <s data-i18n="file.s150.pdf">S-150 Pile layout.pdf</s></span><span class="ver" data-i18n="files.flagged">flagged</span></div>
-                  </div>
-                </div>
-              </div>
-              <div class="legend">
-                <span><span class="dot"></span><span data-i18n="files.legend.mapped">linked folder</span></span>
-                <span data-i18n="files.legend.flagged">flagged: deleted in Forma, kept in the site system</span>
-              </div>
-
-              <div class="vh">
-                <div class="vh-head"><span class="label" data-i18n="files.history">VERSION HISTORY</span><span data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></div>
-                <div class="vh-row cols label"><span data-i18n="files.col.ver">VER</span><span data-i18n="files.col.copied">COPIED</span><span data-i18n="files.col.to">TO</span></div>
-                <div class="vh-row"><span class="now">V4<span class="dot"></span></span><span>2026-10-14 09:12</span><span data-i18n="files.path">Drawings/Structural</span></div>
-                <div class="vh-row"><span>V3</span><span>2026-09-30 15:41</span><span data-i18n="files.path">Drawings/Structural</span></div>
-                <div class="vh-row"><span>V2</span><span>2026-09-12 11:06</span><span data-i18n="files.path">Drawings/Structural</span></div>
-                <div class="vh-row"><span>V1</span><span>2026-08-28 08:31</span><span data-i18n="files.path">Drawings/Structural</span></div>
-              </div>
-              <figcaption data-i18n="files.caption">Fig. 3 · Example. Folder names, files and dates are illustrative.</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section id="principles" class="split">
-          <h2 data-i18n="principles.title">How your data is handled</h2>
-          <div>
-            <dl class="rows">
-              <div><dt data-i18n="p.oneway.t">Read-only in Autodesk</dt><dd data-i18n="p.oneway.d">The connector reads from Forma Data Management and never writes to it.</dd></div>
-              <div><dt data-i18n="p.nodelete.t">Nothing is deleted</dt><dd data-i18n="p.nodelete.d">The connector does not delete files in your site system. If a file is removed in Autodesk, the connector flags it for you to review.</dd></div>
-              <div><dt data-i18n="p.versions.t">Full version history</dt><dd data-i18n="p.versions.d">Each revision is added as a new version of the existing file, so the file’s history stays in one place.</dd></div>
-              <div><dt data-i18n="p.logged.t">Complete log</dt><dd data-i18n="p.logged.d">Every copy is recorded: which file and version, when, and where it went. Log entries cannot be changed.</dd></div>
-              <div><dt data-i18n="p.nostore.t">No file storage</dt><dd data-i18n="p.nostore.d">Files pass straight from Autodesk to your site system, and the connector does not keep a copy. Only the log is stored.</dd></div>
-              <div><dt data-i18n="p.eu.t">Hosted in the EU</dt><dd data-i18n="p.eu.d">The connector runs on Google Cloud in Finland, so project data stays under EU data-protection law.</dd></div>
-            </dl>
-            <p class="more"><a href="__LINK:sharepoint__" data-i18n="principles.sharepoint">SharePoint access and setup for administrators</a></p>
-          </div>
-        </section>
-
-        <section id="pricing" class="split">
-          <h2 data-i18n="pricing.title">A fixed monthly price for each project</h2>
-          <div>
-            <p><span data-i18n="pricing.body">There is a one-time setup fee, then a fixed monthly fee for each active project. Everyone on your team can use it, with no per-user charges. When a project ends, syncing stops and we archive it free of charge. Files already copied stay in your site system. Tell us about your projects and we will send you a quote.</span></p>
-            <p class="pricing-cta"><!--email_off--><a class="cta" href="mailto:hello@samofin.com?subject=Quote%20for%20Samofin%20Connector&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20a%20quote%20for%20Samofin%20Connector.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0ANumber%20of%20active%20projects%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="pricing.cta" data-i18n-href="pricing.href">Request a quote</a><!--/email_off--></p>
-          </div>
-        </section>
-
-        <section id="faq" class="split">
-          <h2 data-i18n="faq.title">Questions and answers</h2>
-          <div>
-            <dl class="rows faq">
-              <div><dt data-i18n="faq.types.q">Which file types can it copy?</dt><dd data-i18n="faq.types.a">The connector copies every file in a linked folder unchanged, whatever its type, including PDF, DWG, IFC, RVT and Office files.</dd></div>
-              <div><dt data-i18n="faq.speed.q">How quickly do new revisions appear?</dt><dd data-i18n="faq.speed.a">New revisions appear within an hour. By default, the connector checks linked folders for changes every 15 minutes.</dd></div>
-              <div><dt data-i18n="faq.perms.q">What access does it need?</dt><dd data-i18n="faq.perms.a">In Autodesk, it needs read-only access to Forma Data Management. Your Autodesk administrator grants this as a custom integration. In your site system, it uses its own service account, limited to the projects or sites you choose. It never writes to Autodesk and never deletes anything.</dd></div>
-              <div><dt data-i18n="faq.setup.q">How long does setup take?</dt><dd data-i18n="faq.setup.a">Setup takes a week at most. We link the folders with you and you review a test run. After that, the connector runs alongside your current process for one to two weeks before you switch over.</dd></div>
-              <div><dt data-i18n="faq.revisions.q">What happens when a drawing is revised?</dt><dd data-i18n="faq.revisions.a">The connector adds the new revision as a new version of the existing file in your site system, so its history is kept and nothing is duplicated. It never removes older versions. If a file is renamed or moved, the connector follows it instead of uploading it again.</dd></div>
-              <div><dt data-i18n="faq.targets.q">Which systems does it support?</dt><dd><span data-i18n="faq.targets.a">The source is Forma Data Management (formerly Autodesk Docs, part of Autodesk Construction Cloud). The connector copies to Procore, AjourBox and SharePoint, and one Autodesk project can send to several of them at once.</span> <a href="__LINK:sharepoint__" data-i18n="faq.targets.sharepoint">How the connector works with SharePoint</a></dd></div>
-              <div><dt data-i18n="faq.start.q">When can we start?</dt><dd data-i18n="faq.start.a">Pilot places are open now. Samofin Connector is generally available from 2027. We set up pilot customers first, and they have a say in what we build next.</dd></div>
-            </dl>
-          </div>
-        </section>
-      </main>
-
-      <!--include:footer.html-->
-
+<div class="wrap">
+  <header class="site-header">
+    <a href="__LINK:home__" class="brand" aria-label="Samofin Tækni">
+      <img src="/samofin-mark.svg" alt="">
+      <span class="brand-name">Samofin <span>Tækni</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections" data-i18n-aria-label="nav.label">
+      <a href="#problem" data-i18n="nav.problem">Problem</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#files" data-i18n="nav.files">Files</a>
+      <a href="#principles" data-i18n="nav.principles">Data handling</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="header-end">
+      <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.label">
+        <a href="__PATH_EN__" hreflang="en" lang="en" title="English" aria-current="page" data-i18n-aria-current="lang.current.en">EN</a>
+        <a href="__PATH_IS__" hreflang="is" lang="is" title="Íslenska" aria-current="false" data-i18n-aria-current="lang.current.is">IS</a>
+      </div>
+      <a class="header-mail" href="mailto:hello@samofin.com">hello@samofin.com</a>
     </div>
-  </div>
+  </header>
 </div>
-<script>
-// Fig. 2 motion: while the diagram is on screen, each cycle bumps S-101's version in the
-// source, flies it to the connector, logs it, then fans it out to every target.
-(() => {
-  const fig = document.querySelector('#how figure');
-  if (!fig || !fig.animate || !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  let v = 4, visible = false, running = false;
-  const at = (ms, fn) => setTimeout(fn, ms);
-  const set = (k) => fig.querySelectorAll(`[data-v="${k}"]`).forEach((el) => { el.textContent = `V${v}`; });
-  const fly = (n, duration) => fig.querySelectorAll(`[data-tok="${n}"]`).forEach((el) => {
-    if (!el.offsetParent) return; // in the hidden wide/narrow variant
-    const ax = el.closest('.vline') ? 'top' : 'left';
-    el.animate([
-      { [ax]: '12%', opacity: 0 },
-      { opacity: 1, offset: 0.12 },
-      { opacity: 1, offset: 0.85 },
-      { [ax]: '86%', opacity: 0 },
-    ], { duration, easing: 'cubic-bezier(.45,0,.25,1)' });
-  });
-  const cycle = () => {
-    if (!visible) { running = false; return; }
-    v = v >= 9 ? 1 : v + 1;
-    set('src'); fig.dataset.state = 'src';
-    at(600, () => fly(1, 1100));
-    at(1700, () => set('log'));
-    at(1950, () => fly(2, 1000));
-    at(2950, () => { set('tgt'); fig.dataset.state = 'tgt'; });
-    at(6200, cycle);
-  };
-  new IntersectionObserver(([e]) => {
-    visible = e.isIntersecting;
-    if (visible && !running) { running = true; at(400, cycle); }
-  }, { threshold: 0.4 }).observe(fig);
-})();
 
+<main>
+  <section id="top" class="hero">
+    <div class="wrap">
+      <h1 data-i18n="hero.title">Keep Procore, AjourBox and SharePoint up to date with Autodesk Forma</h1>
+      <p class="lede" data-i18n="hero.lede">Samofin Connector copies new drawings, models and documents from Forma Data Management (formerly Autodesk Docs) to the system your site team uses. Designers keep working in Forma as they do today, and the site team sees each new revision in its own system without anyone downloading and uploading files.</p>
+      <div class="actions">
+        <!--email_off--><a class="btn" href="mailto:hello@samofin.com?subject=Samofin%20Connector%20pilot&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20to%20join%20the%20Samofin%20Connector%20pilot.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0AProject%20we%27d%20start%20with%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="hero.cta" data-i18n-href="hero.cta.href">Join the pilot</a><!--/email_off-->
+        <span class="status" data-i18n="hero.status">Pilot places open now · general launch 2027</span>
+      </div>
+
+      <figure class="stage" style="margin-left:0;margin-right:0;margin-bottom:0;">
+        <div class="window" role="group" aria-label="Example of the connector log" data-i18n-aria-label="hero.log.label">
+          <div class="window-bar">
+            <span class="who"><img src="/samofin-mark.svg" alt="">Samofin Connector</span>
+            <span class="live" data-i18n="hero.log.status">Checking linked folders every 15 minutes</span>
+          </div>
+          <div class="scroll-x">
+            <table class="data">
+              <thead><tr><th class="hide-sm" data-i18n="files.col.copied">Copied</th><th data-i18n="hero.log.file">File</th><th data-i18n="files.col.ver">Version</th><th data-i18n="files.col.to">To</th><th class="hide-sm" data-i18n="hero.log.folder">Folder</th></tr></thead>
+              <tbody>
+                <tr><td class="m hide-sm">2026-10-14 09:12</td><td class="file" data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</td><td><span class="ver new">V4</span></td><td><span class="sys"><img src="/icons/procore.png" alt="">Procore</span></td><td class="path hide-sm" data-i18n="files.path">Drawings/Structural</td></tr>
+                <tr><td class="m hide-sm">2026-10-14 09:12</td><td class="file" data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</td><td><span class="ver new">V4</span></td><td><span class="sys"><img src="/icons/eg-ajour.svg" alt="">AjourBox</span></td><td class="path hide-sm" data-i18n="files.path">Drawings/Structural</td></tr>
+                <tr><td class="m hide-sm">2026-10-14 09:12</td><td class="file" data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</td><td><span class="ver new">V4</span></td><td><span class="sys"><img src="/icons/sharepoint.svg" alt="">SharePoint</span></td><td class="path hide-sm" data-i18n="files.path">Drawings/Structural</td></tr>
+                <tr><td class="m hide-sm">2026-10-13 16:05</td><td class="file" data-i18n="file.a110.pdf">A-110 Floor plan, level 1.pdf</td><td><span class="ver">V6</span></td><td><span class="sys"><img src="/icons/procore.png" alt="">Procore</span></td><td class="path hide-sm" data-i18n="files.path.arch">Drawings/Architectural</td></tr>
+                <tr><td class="m hide-sm">2026-10-13 16:05</td><td class="file" data-i18n="file.a110.pdf">A-110 Floor plan, level 1.pdf</td><td><span class="ver">V6</span></td><td><span class="sys"><img src="/icons/sharepoint.svg" alt="">SharePoint</span></td><td class="path hide-sm" data-i18n="files.path.arch">Drawings/Architectural</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <figcaption class="caption" data-i18n="hero.log.caption">Example. File names and times are illustrative.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="problem" class="sec night">
+    <div class="wrap two">
+      <div>
+        <h2 data-i18n="problem.title">When files are copied by hand, the site falls behind</h2>
+        <p class="lede" style="margin-top:24px;" data-i18n="problem.body">Architects and engineers publish their drawings in Forma Data Management. Contractors, however, run site work and quality control in Procore, AjourBox or SharePoint. Someone has to copy each revision from one system to the other. It is repetitive work, and a single missed revision can mean building from an outdated drawing.</p>
+      </div>
+      <figure style="margin:0;">
+        <div class="drift-box scroll-x">
+          <table class="data" aria-label="Drawing versions in Forma and on site" data-i18n-aria-label="drift.table.label">
+            <thead><tr><th data-i18n="drift.drawing">Drawing</th><th>Forma</th><th data-i18n="drift.site">Site</th><th data-i18n="drift.status">Status</th></tr></thead>
+            <tbody>
+              <tr><td><span class="mono">S-101</span><span class="desc" data-i18n="file.s101">Foundation plan</span></td><td><span class="ver">V4</span></td><td><span class="ver old">V2</span></td><td class="behind" data-i18n="drift.behind2">2 behind</td></tr>
+              <tr><td><span class="mono">S-201</span><span class="desc" data-i18n="file.s201">Sections</span></td><td><span class="ver">V3</span></td><td><span class="ver">V3</span></td><td class="ok" data-i18n="drift.current">current</td></tr>
+              <tr><td><span class="mono">A-110</span><span class="desc" data-i18n="file.a110">Floor plan, level 1</span></td><td><span class="ver">V6</span></td><td><span class="ver old">V5</span></td><td class="behind" data-i18n="drift.behind1">1 behind</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption class="caption" data-i18n="drift.caption">Example. Forma holds the latest revision. The site system holds the last one someone copied.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="how" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="how.title">After setup, new revisions are copied automatically</h2>
+      </div>
+      <video class="explainer" controls muted loop playsinline preload="none" width="1280" height="720" poster="/samofin-construction-sync-poster.jpg" aria-label="Explainer video: how Samofin Connector works (30 seconds)" data-i18n-aria-label="hero.video.label">
+        <source src="/samofin-construction-sync.mp4" type="video/mp4">
+      </video>
+      <ol class="steps" style="margin-top:64px;">
+        <li><div><h3 data-i18n="step.connect.t">Connect</h3><p data-i18n="step.connect.d">Your Autodesk administrator gives Samofin Connector read-only access as a custom integration.</p></div></li>
+        <li><div><h3 data-i18n="step.map.t">Link folders</h3><p data-i18n="step.map.d">We work with you to decide which Autodesk folders go to which folders in your site system.</p></div></li>
+        <li><div><h3 data-i18n="step.review.t">Review</h3><p data-i18n="step.review.d">Before anything is copied, you see a test run that lists every file the connector will create.</p></div></li>
+        <li><div><h3 data-i18n="step.sync.t">Sync</h3><p data-i18n="step.sync.d">From then on, the connector copies each new revision automatically and records it in the log.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="files" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="files.title">Every revision goes to the matching folder</h2>
+        <p class="lede" data-i18n="files.body">Each folder in Forma Data Management is linked to a folder in your site system. When a file changes, the connector copies the new version to the linked folder, and the log records which version went where and when.</p>
+      </div>
+      <figure class="stage" style="margin-left:0;margin-right:0;margin-bottom:0;">
+        <div class="files-grid">
+          <div class="window trees">
+            <div class="tree">
+              <div class="tree-head"><span data-i18n="files.src">Forma Data Management</span><span class="mode" data-i18n="files.read">read</span></div>
+              <div class="tree-body">
+                <div><span class="p" data-i18n="files.root.src">Project Files</span></div>
+                <div class="muted"><span class="p">├─ 01_Arch</span></div>
+                <div><span class="p">├─ <span class="linked">02_Struct</span></span></div>
+                <div><span class="p">│  ├─ <span data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></span><span class="ver new">V4</span></div>
+                <div><span class="p">│  └─ <span data-i18n="file.s201.pdf">S-201 Sections.pdf</span></span><span class="ver">V2</span></div>
+                <div class="muted"><span class="p">└─ 03_Mech</span></div>
+              </div>
+            </div>
+            <div class="tree">
+              <div class="tree-head"><span data-i18n="files.tgt">Site system</span><span class="mode" data-i18n="files.write">write</span></div>
+              <div class="tree-body">
+                <div><span class="p" data-i18n="files.root.tgt">Documents</span></div>
+                <div><span class="p">└─ <span data-i18n="files.dir.drawings">Drawings</span></span></div>
+                <div><span class="p">   └─ <span class="linked" data-i18n="files.dir.structural">Structural</span></span></div>
+                <div><span class="p">      ├─ <span data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></span><span class="ver new">V4</span></div>
+                <div><span class="p">      ├─ <span data-i18n="file.s201.pdf">S-201 Sections.pdf</span></span><span class="ver">V2</span></div>
+                <div><span class="p">      └─ <s data-i18n="file.s150.pdf">S-150 Pile layout.pdf</s></span><span class="flag" data-i18n="files.flagged">flagged</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="notes">
+            <div class="legend">
+              <span><span class="sw-linked"></span><span data-i18n="files.legend.mapped">linked folder</span></span>
+              <span data-i18n="files.legend.flagged">flagged: deleted in Forma, kept in the site system</span>
+            </div>
+            <p class="caption" data-i18n="files.caption">Example. Folder names, files and dates are illustrative.</p>
+          </div>
+          <div class="window">
+            <div class="tree-head"><span data-i18n="files.history">Version history</span><span class="mode" data-i18n="file.s101.pdf">S-101 Foundation plan.pdf</span></div>
+            <table class="data">
+              <thead><tr><th data-i18n="files.col.ver">Version</th><th data-i18n="files.col.copied">Copied</th></tr></thead>
+              <tbody>
+                <tr><td><span class="ver new">V4</span></td><td class="m">2026-10-14 09:12</td></tr>
+                <tr><td><span class="ver">V3</span></td><td class="m">2026-09-30 15:41</td></tr>
+                <tr><td><span class="ver">V2</span></td><td class="m">2026-09-12 11:06</td></tr>
+                <tr><td><span class="ver">V1</span></td><td class="m">2026-08-28 08:31</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="principles" class="sec night">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="principles.title">How your data is handled</h2>
+      </div>
+      <dl class="facts">
+        <div><dt data-i18n="p.oneway.t">Read-only in Autodesk</dt><dd data-i18n="p.oneway.d">The connector reads from Forma Data Management and never writes to it.</dd></div>
+        <div><dt data-i18n="p.nodelete.t">Nothing is deleted</dt><dd data-i18n="p.nodelete.d">The connector does not delete files in your site system. If a file is removed in Autodesk, the connector flags it for you to review.</dd></div>
+        <div><dt data-i18n="p.versions.t">Full version history</dt><dd data-i18n="p.versions.d">Each revision is added as a new version of the existing file, so the file’s history stays in one place.</dd></div>
+        <div><dt data-i18n="p.logged.t">Complete log</dt><dd data-i18n="p.logged.d">Every copy is recorded: which file and version, when, and where it went. Log entries cannot be changed.</dd></div>
+        <div><dt data-i18n="p.nostore.t">No file storage</dt><dd data-i18n="p.nostore.d">Files pass straight from Autodesk to your site system, and the connector does not keep a copy. Only the log is stored.</dd></div>
+        <div><dt data-i18n="p.eu.t">Hosted in the EU</dt><dd data-i18n="p.eu.d">The connector runs on Google Cloud in Finland, so project data stays under EU data-protection law.</dd></div>
+      </dl>
+      <p class="more"><a href="__LINK:sharepoint__" data-i18n="principles.sharepoint">SharePoint access and setup for administrators</a></p>
+    </div>
+  </section>
+
+  <section id="pricing" class="sec signal">
+    <div class="wrap band-grid">
+      <div>
+        <h2 data-i18n="pricing.title">A fixed monthly price for each project</h2>
+        <p class="lede" style="margin-top:20px;" data-i18n="pricing.body">There is a one-time setup fee, then a fixed monthly fee for each active project. Everyone on your team can use it, with no per-user charges. When a project ends, syncing stops and we archive it free of charge. Files already copied stay in your site system. Tell us about your projects and we will send you a quote.</p>
+      </div>
+      <div class="actions">
+        <!--email_off--><a class="btn ink" href="mailto:hello@samofin.com?subject=Quote%20for%20Samofin%20Connector&amp;body=Hi%2C%0D%0A%0D%0AWe%27d%20like%20a%20quote%20for%20Samofin%20Connector.%0D%0A%0D%0ACompany%3A%20%0D%0ATarget%20system%20%28Procore%20%2F%20AjourBox%20%2F%20SharePoint%29%3A%20%0D%0ANumber%20of%20active%20projects%3A%20%0D%0AWhen%20we%27d%20like%20to%20start%3A%20%0D%0A%0D%0ABest%20regards%2C%0D%0A" data-i18n="pricing.cta" data-i18n-href="pricing.href">Request a quote</a><!--/email_off-->
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sec">
+    <div class="wrap two">
+      <h2 data-i18n="faq.title">Questions and answers</h2>
+      <dl class="qa">
+        <div><dt data-i18n="faq.types.q">Which file types can it copy?</dt><dd data-i18n="faq.types.a">The connector copies every file in a linked folder unchanged, whatever its type, including PDF, DWG, IFC, RVT and Office files.</dd></div>
+        <div><dt data-i18n="faq.speed.q">How quickly do new revisions appear?</dt><dd data-i18n="faq.speed.a">New revisions appear within an hour. By default, the connector checks linked folders for changes every 15 minutes.</dd></div>
+        <div><dt data-i18n="faq.perms.q">What access does it need?</dt><dd data-i18n="faq.perms.a">In Autodesk, it needs read-only access to Forma Data Management. Your Autodesk administrator grants this as a custom integration. In your site system, it uses its own service account, limited to the projects or sites you choose. It never writes to Autodesk and never deletes anything.</dd></div>
+        <div><dt data-i18n="faq.setup.q">How long does setup take?</dt><dd data-i18n="faq.setup.a">Setup takes a week at most. We link the folders with you and you review a test run. After that, the connector runs alongside your current process for one to two weeks before you switch over.</dd></div>
+        <div><dt data-i18n="faq.revisions.q">What happens when a drawing is revised?</dt><dd data-i18n="faq.revisions.a">The connector adds the new revision as a new version of the existing file in your site system, so its history is kept and nothing is duplicated. It never removes older versions. If a file is renamed or moved, the connector follows it instead of uploading it again.</dd></div>
+        <div><dt data-i18n="faq.targets.q">Which systems does it support?</dt><dd><span data-i18n="faq.targets.a">The source is Forma Data Management (formerly Autodesk Docs, part of Autodesk Construction Cloud). The connector copies to Procore, AjourBox and SharePoint, and one Autodesk project can send to several of them at once.</span> <a href="__LINK:sharepoint__" data-i18n="faq.targets.sharepoint">How the connector works with SharePoint</a></dd></div>
+        <div><dt data-i18n="faq.start.q">When can we start?</dt><dd data-i18n="faq.start.a">Pilot places are open now. Samofin Connector is generally available from 2027. We set up pilot customers first, and they have a say in what we build next.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<!--include:footer.html-->
+
+<script>
 // Explainer video: plays muted on loop while on screen, unless reduced motion or reduced data is
 // preferred, the viewport is phone-sized (the file is large), or the visitor paused it themselves.
 (() => {
